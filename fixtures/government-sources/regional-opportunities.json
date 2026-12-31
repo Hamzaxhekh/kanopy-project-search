@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "snapshot": "full",
+  "complete": true,
+  "results": [
+    {
+      "code": "RP-201",
+      "ref": "DEMO-EDU-2027-08",
+      "name": "Learning management system with classroom hardware",
+      "details": "Supply classroom hardware and implement a learning management software platform. Includes software development, teacher training and ongoing technical support.",
+      "authority": "Demonstration Regional Education Board",
+      "kind": "Tender",
+      "area": "Southern region",
+      "issuedAt": "2026-12-19T09:00:00Z",
+      "dueAt": "2027-03-15T15:00:00Z",
+      "valueMinor": 27000000,
+      "money": "USD",
+      "state": "open",
+      "qualification": "Consortium bids permitted. Both hardware and software delivery capabilities must be demonstrated.",
+      "submission": "Review the issuing authority's tender instructions.",
+      "links": []
+    },
+    {
+      "code": "RP-202",
+      "ref": "DEMO-QA-2027-06",
+      "name": "Independent software testing services",
+      "details": "Provide software testing and QA services for three public service applications, including accessibility, performance and regression testing.",
+      "authority": "Demonstration Regional Technology Office",
+      "kind": "RFQ",
+      "area": "Southern region",
+      "issuedAt": "2026-12-22T09:00:00Z",
+      "dueAt": "2027-02-08T15:00:00Z",
+      "valueMinor": 6500000,
+      "money": "USD",
+      "state": "open",
+      "links": []
+    },
+    {
+      "code": "RP-203",
+      "ref": "DEMO-IT-2027-11",
+      "name": "Managed IT services framework",
+      "details": "The detailed scope and closing date have not yet been published. Interested suppliers should monitor the original notice.",
+      "authority": "Demonstration Regional Administration",
+      "kind": "Prior notice",
+      "area": "Southern region",
+      "issuedAt": "2026-12-23T09:00:00Z",
+      "state": "unknown",
+      "links": []
+    },
+    {
+      "code": "RP-204",
+      "ref": "DEMO-HARDWARE-2027-07",
+      "name": "Desktop computers and printers",
+      "details": "Supply desktop computers and printers. Hardware only. No application development, configuration or support services are included.",
+      "authority": "Demonstration Regional Administration",
+      "kind": "RFQ",
+      "area": "Southern region",
+      "issuedAt": "2026-12-20T09:00:00Z",
+      "dueAt": "2027-01-25T12:00:00Z",
+      "state": "open",
+      "links": []
+    }
+  ]
+}

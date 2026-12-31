@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "isComplete": true,
+  "items": [
+    {
+      "noticeId": "DS-01",
+      "procurementRef": "DEMO-DIG-2027-01",
+      "heading": "Citizen services portal design and development",
+      "scope": "Design and develop an accessible web portal for citizen services, with workflow automation and twelve months of application maintenance.",
+      "department": "Demonstration Department of Digital Services",
+      "procedure": "RFP",
+      "location": "Capital region",
+      "dates": {
+        "issued": "2026-12-16T09:00:00Z",
+        "closes": "2027-02-22T16:00:00Z"
+      },
+      "amount": { "minor": 18500000, "currency": "USD" },
+      "state": "open",
+      "eligibility": "Registered software agencies with demonstrable delivery experience.",
+      "howToApply": "Refer to the department notice and latest addendum.",
+      "files": [
+        {
+          "name": "Department addendum (mock)",
+          "href": "https://digital.example.invalid/notices/DS-01/addendum.pdf"
+        }
+      ]
+    },
+    {
+      "noticeId": "DS-02",
+      "procurementRef": "DEMO-CLOUD-2027-02",
+      "heading": "Cloud migration and DevOps support",
+      "scope": "Migrate departmental applications to a managed cloud environment. Establish DevOps pipelines, observability, automated deployments and disaster recovery procedures.",
+      "department": "Demonstration Department of Digital Services",
+      "procedure": "EOI",
+      "location": "National",
+      "dates": {
+        "issued": "2026-12-21T10:00:00Z",
+        "closes": "2027-02-10T12:00:00Z"
+      },
+      "state": "open",
+      "files": []
+    },
+    {
+      "noticeId": "DS-03",
+      "procurementRef": "DEMO-MOBILE-2027-03",
+      "heading": "Public transport mobile application",
+      "scope": "Build iOS and Android mobile applications for journey planning, ticketing integration and accessible real-time passenger information.",
+      "department": "Demonstration Transport Office",
+      "procedure": "RFP",
+      "location": "Western region",
+      "dates": {
+        "issued": "2026-12-10T09:00:00Z",
+        "closes": "2027-02-15T16:00:00Z"
+      },
+      "amount": { "minor": 12000000, "currency": "USD" },
+      "state": "open",
+      "files": []
+    },
+    {
+      "noticeId": "DS-04",
+      "procurementRef": "DEMO-WEB-2026-18",
+      "heading": "Municipal website maintenance",
+      "scope": "Website maintenance, accessibility improvements and software support for the municipal public website.",
+      "department": "Demonstration Municipal Council",
+      "procedure": "RFQ",
+      "location": "Eastern region",
+      "dates": {
+        "issued": "2026-10-01T10:00:00Z",
+        "closes": "2026-12-01T12:00:00Z"
+      },
+      "state": "cancelled",
+      "files": []
+    }
+  ]
+}

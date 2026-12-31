@@ -1,0 +1,53 @@
+{
+  "name": "test-project",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0 <23 || >=24"
+  },
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --max-warnings=0",
+    "format": "prettier --write src scripts tests fixtures next.config.ts postcss.config.mjs eslint.config.mjs tsconfig.json package.json",
+    "format:check": "prettier --check src scripts tests fixtures next.config.ts postcss.config.mjs eslint.config.mjs tsconfig.json package.json",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "db:migrate": "tsx scripts/database.ts migrate",
+    "db:status": "tsx scripts/database.ts status",
+    "db:backup": "tsx scripts/backup.ts",
+    "db:migration:create": "typeorm migration:create",
+    "db:seed": "tsx scripts/platform.ts seed",
+    "admin:bootstrap": "tsx scripts/platform.ts bootstrap",
+    "sources:import": "tsx scripts/platform.ts import",
+    "worker:once": "tsx scripts/platform.ts worker",
+    "worker": "tsx scripts/platform.ts worker --watch"
+  },
+  "dependencies": {
+    "@next/env": "16.5.3",
+    "@node-rs/argon2": "2.2.2",
+    "better-sqlite3": "13.2.0",
+    "iron-session": "9.1.1",
+    "next": "16.5.3",
+    "nodemailer": "11.1.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "reflect-metadata": "0.2.2",
+    "server-only": "0.0.1",
+    "typeorm": "1.1.4",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "22.19.3",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "prettier": "3.8.1",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  }
+}

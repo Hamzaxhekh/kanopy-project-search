@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "snapshotKind": "full",
+  "complete": true,
+  "notices": [
+    {
+      "id": "NP-101",
+      "reference": "DEMO-DIG-2027-01",
+      "title": "Citizen services portal design and development",
+      "description": "Design, develop, test and deploy an accessible web portal for citizen service requests. Scope includes case tracking, secure integrations, staff training and twelve months of software maintenance.",
+      "buyer": "Demonstration Department of Digital Services",
+      "type": "RFP",
+      "region": "Capital region",
+      "published": "2026-12-15T09:00:00Z",
+      "deadline": "2027-02-20T16:00:00Z",
+      "budgetMinor": 18500000,
+      "currency": "USD",
+      "status": "open",
+      "eligibility": "Registered software agencies with at least three comparable web application projects. Full requirements are in the source notice.",
+      "instructions": "Submit a technical proposal and a separate financial proposal through the issuing portal before the stated deadline.",
+      "documents": [
+        {
+          "title": "Request for proposals (mock)",
+          "url": "https://procurement.example.invalid/documents/NP-101.pdf"
+        }
+      ]
+    },
+    {
+      "id": "NP-102",
+      "reference": "DEMO-HEALTH-2027-04",
+      "title": "Hospital ERP implementation and systems integration",
+      "description": "Implement an ERP system covering inventory, procurement and finance. Integrate existing clinical systems and migrate legacy data.",
+      "buyer": "Demonstration Health Authority",
+      "type": "Tender",
+      "region": "Northern region",
+      "published": "2026-12-18T10:00:00Z",
+      "deadline": "2027-03-05T12:00:00Z",
+      "budgetMinor": 42000000,
+      "currency": "USD",
+      "status": "open",
+      "eligibility": "Evidence of enterprise systems delivery and a documented data migration plan.",
+      "instructions": "Use the electronic submission process in the source tender.",
+      "documents": []
+    },
+    {
+      "id": "NP-103",
+      "reference": "DEMO-SUPPLY-2027-09",
+      "title": "Supply of office furniture",
+      "description": "Supply and install desks, chairs and storage cabinets. Furniture only; no IT services.",
+      "buyer": "Demonstration Public Estates Office",
+      "type": "RFQ",
+      "region": "Capital region",
+      "published": "2026-12-20T09:00:00Z",
+      "deadline": "2027-01-30T14:00:00Z",
+      "status": "open",
+      "documents": []
+    },
+    {
+      "id": "NP-104",
+      "reference": "DEMO-DATA-2026-22",
+      "title": "Open data analytics platform",
+      "description": "Develop a data analytics platform with public dashboards, data engineering pipelines and automated quality checks.",
+      "buyer": "Demonstration Statistics Bureau",
+      "type": "RFP",
+      "region": "National",
+      "published": "2026-09-01T09:00:00Z",
+      "deadline": "2026-11-01T16:00:00Z",
+      "budgetMinor": 9500000,
+      "currency": "USD",
+      "status": "awarded",
+      "documents": []
+    },
+    {
+      "id": "NP-BAD",
+      "title": "Malformed fixture: missing buyer and description"
+    }
+  ]
+}
